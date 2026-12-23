@@ -1,5 +1,9 @@
 # Learn List（学习清单）
 
+> **NO CLAUDE · MITNC-1.0** — [License](LICENSE)
+> The project’s original work is offered under the MIT + NO CLAUDE license. The exclusion targets Anthropic and its covered systems as defined in the license; independent users retain the rights it grants.
+> Prior MIT grants remain valid for copies already received under those terms. Third-party and upstream materials retain their own copyright and license notices.
+
 Learn List 是一个离线优先的 Android 学习打卡应用：把艾宾浩斯复习、阅读计划、重复待办、番茄钟、目标和倒计时放进同一个每日驾驶舱。数据默认只保存在手机本机，不需要账号或服务器。
 
 ## 首版能力
